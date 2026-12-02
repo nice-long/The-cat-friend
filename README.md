@@ -20,9 +20,9 @@ Chưa kiểm tra đầy đủ trong game. Có thể còn lỗi.
 |---|---|---|
 | 0 | Di chuyển: đi bộ, chạy, đi lùi, lén lút (sneak), tự chọn theo tình huống | Đã viết, cần test |
 | 1 | Tâm trạng, đói, tự ăn và để dành đồ, túi đồ riêng, nhật ký, thoát lava/lửa/nước, tránh creeper/warden/wither, núp sau lưng khi yếu máu | Đã viết, cần test |
-| 2 | Nhặt đồ, đặt đuốc khi tối, lò nung, giường, nhiệm vụ đơn giản | Chưa làm |
-| 3 | Chặt cây, đào quặng, chế đồ | Chưa làm |
-| 4 | Chiến đấu nâng cao (khiên, cung, kiếm phối hợp) | Chưa làm |
+| 2 | Nhặt đồ, đặt đuốc khi tối, lò nung, giường, nhiệm vụ đơn giản | khá ổn |
+| 3 | Chặt cây, đào quặng, chế đồ | khá ổn |
+| 4 | Chiến đấu nâng cao (khiên, cung, kiếm phối hợp) | cần test |
 
 ## Giới hạn của Bedrock
 Boris là mob, không phải player thật: Script API không cho mob tự tìm đường tới tọa độ bất kỳ, không có API chế đồ, và mob không dùng khiên hay cung như người chơi. Vì vậy bản này đơn giản hơn mod Java gốc, và việc thoát hiểm dùng dịch chuyển tới chỗ an toàn gần nhất.
